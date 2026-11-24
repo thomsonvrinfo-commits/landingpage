@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    ignore:
+      # three.js is pinned to r128 on purpose so the 3D look never changes by surprise
+      - dependency-name: "three"
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly

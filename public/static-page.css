@@ -1,0 +1,30 @@
+/* Shared by the 404 page and the no-JavaScript fallback (kept external so the CSP can stay strict) */
+html { background: #0d0d0c; }
+body { margin: 0; }
+.static { box-sizing: border-box; min-height: 100vh; padding: 48px 28px; background: #0d0d0c; color: #f1ece0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; line-height: 1.6; }
+.static h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 9vw, 88px); line-height: 1; margin: 0 0 16px; }
+.static p { color: #9a958a; max-width: 34em; margin: 0 0 14px; }
+.static a { color: #f1ece0; }
+.static a.btn { display: inline-block; margin-top: 10px; padding: 13px 22px; border-radius: 10px; background: #2f5bff; color: #fff; text-decoration: none; font-weight: 500; }
+
+/* Privacy policy page */
+.legal { box-sizing: border-box; max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; color: #f1ece0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; line-height: 1.7; }
+.legal .back { display: inline-block; margin-bottom: 40px; color: #9a958a; text-decoration: none; font-size: 14px; }
+.legal .back:hover { color: #f1ece0; }
+.legal h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(40px, 8vw, 72px); line-height: 1; margin: 8px 0 16px; letter-spacing: -0.02em; }
+.legal .lead { color: #9a958a; font-size: 18px; margin: 0 0 8px; }
+.legal .meta { font-family: ui-monospace, 'JetBrains Mono', monospace; font-size: 12px; color: #9a958a; margin: 0; }
+.legal .toc { margin: 40px 0 56px; padding: 20px 24px; border: 1px solid rgba(241, 236, 224, 0.14); border-radius: 12px; }
+.legal .toc ol { margin: 12px 0 0; padding-left: 20px; }
+.legal .toc a { color: #9a958a; text-decoration: none; font-size: 15px; }
+.legal .toc a:hover { color: #f1ece0; }
+.legal section { padding: 28px 0; border-top: 1px solid rgba(241, 236, 224, 0.1); scroll-margin-top: 24px; }
+.legal h2 { font-size: 22px; font-weight: 600; margin: 0 0 14px; letter-spacing: -0.01em; }
+.legal h2 span { font-family: ui-monospace, monospace; font-size: 12px; color: #9a958a; margin-right: 10px; font-weight: 400; }
+.legal p, .legal li { color: #b9b4a8; font-size: 16px; }
+.legal ul { padding-left: 20px; margin: 12px 0; }
+.legal li { margin: 6px 0; }
+.legal a { color: #7f9bff; }
+.legal .notice { border: 1px solid rgba(232, 177, 58, 0.35); border-radius: 10px; padding: 18px 20px; background: rgba(232, 177, 58, 0.06); }
+.legal .notice p { margin: 0; color: #d8d2c4; }
+.legal .notice .nt { font-weight: 600; color: #e8b13a; margin-bottom: 6px; }
