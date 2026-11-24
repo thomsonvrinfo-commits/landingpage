@@ -1,3 +1,4 @@
+
 import { Fragment } from 'react'
 import { LINKS, CONTACT } from '../config.js'
 import { STOPS, MARKETS, EDGE_STAT, EDGE_NOTE, RISK_NOTE } from '../content.js'
@@ -29,6 +30,7 @@ export default function Stops({ stopRefs, numRef, onWatchReplay }) {
       {STOPS.map((s, i) => {
         const setRef = (el) => { stopRefs.current[i] = el }
         const Heading = i === 0 ? 'h1' : 'h2'
+
         return (
           <section className="st" ref={setRef} key={s.id} aria-label={s.id}>
             <div className="in">
@@ -37,16 +39,20 @@ export default function Stops({ stopRefs, numRef, onWatchReplay }) {
                   <span ref={numRef}>0</span>%<small>{EDGE_STAT.label}</small>
                 </div>
               )}
+
               <Heading className={s.id === 'edge' ? 'sub' : undefined}>
                 <Words parts={s.title} />
               </Heading>
+
               {s.text && <p>{s.text}</p>}
               {s.id === 'edge' && <p className="note">{EDGE_NOTE}</p>}
 
               {s.id === 'start' && (
                 <div className="row">
-                  <a className="btn" href={LINKS.register} target="_blank" rel="noopener noreferrer">Start free</a>
-                  <button className="btn g" type="button" onClick={onWatchReplay}>Watch a replay</button>
+                  <a className="btn" href={LINKS.register}>Start free</a>
+                  <button className="btn g" type="button" onClick={onWatchReplay}>
+                    Watch a replay
+                  </button>
                 </div>
               )}
 
@@ -55,22 +61,37 @@ export default function Stops({ stopRefs, numRef, onWatchReplay }) {
                   <div className="chips">
                     {MARKETS.map((m) => <span key={m}>{m}</span>)}
                   </div>
+
                   <div className="row">
-                    <a className="btn" href={LINKS.register} target="_blank" rel="noopener noreferrer">Start free</a>
-                    <a className="btn g" href={LINKS.login} target="_blank" rel="noopener noreferrer">Log in</a>
+                    <a className="btn" href={LINKS.register}>Start free</a>
+                    <a className="btn g" href={LINKS.login}>Log in</a>
                   </div>
+
                   <div className="soc">
-                    <a href={LINKS.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp support"><WhatsAppIcon /></a>
+                    <a href={LINKS.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp support">
+                      <WhatsAppIcon />
+                    </a>
+
                     {LINKS.youtube && (
-                      <a href={LINKS.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube"><YouTubeIcon /></a>
+                      <a href={LINKS.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                        <YouTubeIcon />
+                      </a>
                     )}
-                    <a href={LINKS.telegram} target="_blank" rel="noopener noreferrer" aria-label="Telegram"><TelegramIcon /></a>
-                    <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><InstagramIcon /></a>
+
+                    <a href={LINKS.telegram} target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                      <TelegramIcon />
+                    </a>
+
+                    <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                      <InstagramIcon />
+                    </a>
                   </div>
+
                   <p className="ct">
                     {CONTACT.email} · {CONTACT.phone} ·{' '}
                     <a href={LINKS.privacy}>Privacy Policy</a>
                   </p>
+
                   <p className="note">{RISK_NOTE}</p>
                 </>
               )}
