@@ -5,6 +5,7 @@ import VideoModal from './components/VideoModal.jsx'
 import { STOPS, EDGE_STAT } from './content.js'
 import { createScene } from './scene/createScene.js'
 import { clamp01 } from './lib/clamp.js'
+import { captureReferral } from './lib/referral.js'
 
 const STOP_COUNT = STOPS.length // 5 stops = 4 swipes
 
@@ -75,6 +76,10 @@ export default function App() {
   const closeVideo = useCallback(() => {
     setVideoOpen(false)
     lastFocus.current?.focus?.()
+  }, [])
+
+  useEffect(() => {
+    captureReferral(window)
   }, [])
 
   return (
