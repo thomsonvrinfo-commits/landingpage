@@ -45,7 +45,7 @@ git push -u origin main
 
 ## Security
 
-Static site: no logins, forms, cookies or third-party scripts. What is already set up:
+Static site: no logins or forms. It uses one first-party referral cookie for up to 60 days; no third-party scripts are used. What is already set up:
 
 - `public/_headers` – HTTPS enforcement (HSTS), clickjacking protection, no MIME sniffing, locked-down browser permissions,
   and a strict **Content-Security-Policy in report-only mode**.
